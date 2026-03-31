@@ -1,0 +1,6 @@
+name,os,role,status,environment,ip
+web01,Ubuntu,web,active,prod,192.168.1.10
+db01,Ubuntu,database,active,prod,192.168.1.11
+app01,CentOS,application,active,test,192.168.1.12
+win01,Windows Server 2019,file-server,inactive,dev,192.168.1.13
+backup01,Ubuntu,backup,active,prod,192.168.1.14
